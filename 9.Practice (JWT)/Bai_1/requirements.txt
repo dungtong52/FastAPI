@@ -1,0 +1,19 @@
+fastapi
+uvicorn[standard]
+
+# Database
+sqlalchemy >= 2.0
+asyncpg
+alembic
+
+# Config
+pydantic-settings
+
+# Security
+python-jose[cryptography]
+passlib[bcrypt]
+
+# Validation / Utils
+email-validator
+
+
